@@ -4,3 +4,4 @@ class Type:
         self.fort_contre = fort_contre
         self.faible_contre = faible_contre
 
+
